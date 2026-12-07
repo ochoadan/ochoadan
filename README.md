@@ -6,7 +6,7 @@ I design, build, deploy and run production systems end to end, from the database
 
 ## keypaste · ⭐ 1,700 stars
 
-[![GitHub stars](https://img.shields.io/github/stars/notinferred/keypaste?style=for-the-badge&logo=github&label=stars&color=yellow)](https://github.com/notinferred/keypaste/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/notinferred/keypaste?style=for-the-badge&logo=github&label=stars&color=yellow)](https://github.com/notinferred/keypaste)
 
 **[notinferred/keypaste](https://github.com/notinferred/keypaste)**: an open-source local secrets manager on a KeePass (KDBX) file, with 1,700 GitHub stars since its 2026 launch. Run apps without `.env` files, and AI agents get a secret only when you approve it or a rule you set allows it. Built in C#/.NET, with an MCP server and a browser extension. [keypaste.com](https://keypaste.com)
 
