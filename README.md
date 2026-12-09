@@ -4,7 +4,7 @@
 
 I design, build, deploy and run production systems end to end, from the database to the screen to the box it runs on. Open to freelance and contract work.
 
-## keypaste · ⭐ 1,700 stars
+## keypaste
 
 [![GitHub stars](https://img.shields.io/github/stars/notinferred/keypaste?style=for-the-badge&logo=github&label=stars&color=yellow)](https://github.com/notinferred/keypaste)
 
